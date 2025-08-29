@@ -41,11 +41,9 @@ To run this project locally, follow these steps:
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/bhavanishankar7075/WEATHER-APP
+    git clone [https://github.com/Chakriroy11/WEATHER-APP](https://github.com/Chakriroy11/WEATHER-APP)
     cd WEATHER-APP
     ```
-    *(Note: Replace `https://github.com/bhavanishankar7075/WEATHER-APP` with the actual URL of your GitHub repository.)*
-
 2.  **Open `index.html`:**
     Simply open the `index.html` file in your web browser. All necessary CSS and JavaScript files are linked locally or via CDN.
 
